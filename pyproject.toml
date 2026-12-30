@@ -7,6 +7,7 @@ name = "otoutsushi"
 version = "0.1.0"
 description = "Local transcription and practice studio for guitar, bass, drums and vocals"
 requires-python = ">=3.11,<3.12"
+license = { text = "MIT" }
 dependencies = [
   "numpy==1.26.4", "scipy==1.14.1", "librosa==0.11.0",
   "soundfile==0.13.1", "basic-pitch[onnx]==0.4.0",

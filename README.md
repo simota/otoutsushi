@@ -241,4 +241,4 @@ codesign --verify --deep --strict src-tauri/target/release/bundle/macos/Otoutsus
 | `tests/`, `e2e/` | 楽譜・保存の検証、実モデルを通る画面テスト       |
 | `scripts/`       | 配布ランタイム生成、評価用音源・評価処理         |
 
-[依存コンポーネント](THIRD_PARTY_NOTICES.md)
+[ライセンス（MIT）](LICENSE) · [依存コンポーネント](THIRD_PARTY_NOTICES.md)
