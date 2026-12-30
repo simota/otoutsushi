@@ -1,0 +1,694 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04633C9D2CC1D0E7DC2BDBF8 = {
+			isa = PBXBuildFile;
+			fileRef = A5803EC528636E9F709AC903;
+		};
+		1072EDE7992AB509480D78A1 = {
+			isa = PBXBuildFile;
+			fileRef = 69AFC64D9D5B27531ED548B4;
+		};
+		1296D4F2779084EFE89B6909 = {
+			isa = PBXBuildFile;
+			productRef = 67BF895CC246C42739BFCFC2;
+		};
+		30D43E3A0E1970B430EBC7DE = {
+			isa = PBXBuildFile;
+			fileRef = ED1ED1DF6ECE5AE25D8696E7;
+		};
+		35A1CF30F0738B0CBB2524E2 = {
+			isa = PBXBuildFile;
+			fileRef = 63606CCA3D6F093443915CD7;
+		};
+		41D7F172833C3A0EA85367F9 = {
+			isa = PBXBuildFile;
+			fileRef = B1E797A78E98D538D3220981;
+		};
+		49F135596ACB4D7084C0F26C = {
+			isa = PBXBuildFile;
+			fileRef = 097EF55B5C0981B63D69940E;
+		};
+		573BBC0E4870B0D57B308227 = {
+			isa = PBXBuildFile;
+			fileRef = B25686E811FD9AA111EBA2E3;
+		};
+		683DA88658C72F5C6E86EE20 = {
+			isa = PBXBuildFile;
+			fileRef = 89003C77F4D86840ED3F8B5A;
+		};
+		70CE3F7489AF4A8A370C8A37 = {
+			isa = PBXBuildFile;
+			fileRef = 70B7B534DADD45BEF3AF441D;
+		};
+		730BEA7944D95AD8FBAB9D93 = {
+			isa = PBXBuildFile;
+			fileRef = 545E990EA7B7115DF3C3E37A;
+		};
+		920DD0A52A63F138BB6E84EF = {
+			isa = PBXBuildFile;
+			fileRef = 7C9E754D1E78540201CD0328;
+		};
+		9B82F0DFDFECEA9AD63BF0D5 = {
+			isa = PBXBuildFile;
+			fileRef = E47A61C586CF2137DA766FE4;
+		};
+		B645988F8285DFC492A87669 = {
+			isa = PBXBuildFile;
+			fileRef = F27EFBFE988D49E4F56F5B22;
+		};
+		B6DDDA96EA85206404C4480D = {
+			isa = PBXBuildFile;
+			fileRef = CBE7008D259018F4B07366C6;
+		};
+		B897AADCCBA544CC5C637284 = {
+			isa = PBXBuildFile;
+			fileRef = C239E9CB4AAC39C7EECAAD7B;
+		};
+		C92FB9C9283A35A99890A491 = {
+			isa = PBXBuildFile;
+			fileRef = A90C02CB20343D122D4A25B1;
+		};
+		D2742AD00B9489334689D1AC = {
+			isa = PBXBuildFile;
+			fileRef = 637BF412B8AE55F7ACD7BB6E;
+		};
+		EC150656992D7F3563187E63 = {
+			isa = PBXBuildFile;
+			fileRef = 82276AFDDBE1A34D1F1FF96A;
+		};
+		F5BBFBF16E14CA9FCC1A7187 = {
+			isa = PBXBuildFile;
+			fileRef = 1C3B9D8C913CCF5958B0AF95;
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9984A2CB1AFC08FC6A4D657A = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595;
+			proxyType = 1;
+			remoteGlobalIDString = 8F7FA3F2E055E0BD5F049A01;
+			remoteInfo = Otoutsushi;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		097EF55B5C0981B63D69940E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = TransportBar.swift;
+			sourceTree = "<group>";
+		};
+		1C3B9D8C913CCF5958B0AF95 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SongSession.swift;
+			sourceTree = "<group>";
+		};
+		545E990EA7B7115DF3C3E37A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ChordSheetView.swift;
+			sourceTree = "<group>";
+		};
+		63606CCA3D6F093443915CD7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SetlistViews.swift;
+			sourceTree = "<group>";
+		};
+		637BF412B8AE55F7ACD7BB6E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PlayerPanel.swift;
+			sourceTree = "<group>";
+		};
+		69AFC64D9D5B27531ED548B4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AudioImporter.swift;
+			sourceTree = "<group>";
+		};
+		70B7B534DADD45BEF3AF441D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SongScreen.swift;
+			sourceTree = "<group>";
+		};
+		7C9E754D1E78540201CD0328 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = LibraryModel.swift;
+			sourceTree = "<group>";
+		};
+		82276AFDDBE1A34D1F1FF96A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SongPlayer.swift;
+			sourceTree = "<group>";
+		};
+		846343D97439831A2BE10B8D = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper;
+			path = OtoutsushiKit;
+			sourceTree = "<group>";
+		};
+		89003C77F4D86840ED3F8B5A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = OtoutsushiApp.swift;
+			sourceTree = "<group>";
+		};
+		8C4BB59C35BC2B8B2D3369C2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		A5803EC528636E9F709AC903 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PlayerEngine.swift;
+			sourceTree = "<group>";
+		};
+		A90C02CB20343D122D4A25B1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = LibraryView.swift;
+			sourceTree = "<group>";
+		};
+		B1E797A78E98D538D3220981 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = OtoutsushiUITests.swift;
+			sourceTree = "<group>";
+		};
+		B1F4B28D05F049577146EF27 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = Otoutsushi.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		B25686E811FD9AA111EBA2E3 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SettingsView.swift;
+			sourceTree = "<group>";
+		};
+		C239E9CB4AAC39C7EECAAD7B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = PlaylistScreen.swift;
+			sourceTree = "<group>";
+		};
+		CBE7008D259018F4B07366C6 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ExportMenu.swift;
+			sourceTree = "<group>";
+		};
+		E47A61C586CF2137DA766FE4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xml;
+			path = PrivacyInfo.xcprivacy;
+			sourceTree = "<group>";
+		};
+		ED1ED1DF6ECE5AE25D8696E7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = Assets.xcassets;
+			sourceTree = "<group>";
+		};
+		F27EFBFE988D49E4F56F5B22 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = WaveformView.swift;
+			sourceTree = "<group>";
+		};
+		FD6B1335E74A81655CC91D22 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = OtoutsushiUITests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2882AFCC2ADFF4A44195740F = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1296D4F2779084EFE89B6909,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		863D36AF83E41F790C5BFCC4 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		267AEBE1BACFD8AB573455B5 = {
+			isa = PBXGroup;
+			children = (
+				3737AA7F1DDB3A5752E146CE,
+				7145794BAE561CB35F864751,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2AC8BA37DAC32D5437812408 = {
+			isa = PBXGroup;
+			children = (
+				B1F4B28D05F049577146EF27,
+				FD6B1335E74A81655CC91D22,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3737AA7F1DDB3A5752E146CE = {
+			isa = PBXGroup;
+			children = (
+				792FB98AAB1EB4166591F356,
+				4A3B23D70F4581233B2FCA5D,
+				B6E09C95874670482DEA71ED,
+				EABE2458C5EC8DF25030CDC2,
+				89003C77F4D86840ED3F8B5A,
+			);
+			path = Otoutsushi;
+			sourceTree = "<group>";
+		};
+		4A3B23D70F4581233B2FCA5D = {
+			isa = PBXGroup;
+			children = (
+				7C9E754D1E78540201CD0328,
+				82276AFDDBE1A34D1F1FF96A,
+				1C3B9D8C913CCF5958B0AF95,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		4EAE695AD1F489F78EA3E1C6 = {
+			isa = PBXGroup;
+			children = (
+				846343D97439831A2BE10B8D,
+				267AEBE1BACFD8AB573455B5,
+				5A559843A90E30B141C300FB,
+				2AC8BA37DAC32D5437812408,
+			);
+			sourceTree = "<group>";
+		};
+		5A559843A90E30B141C300FB = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7145794BAE561CB35F864751 = {
+			isa = PBXGroup;
+			children = (
+				B1E797A78E98D538D3220981,
+			);
+			path = OtoutsushiUITests;
+			sourceTree = "<group>";
+		};
+		792FB98AAB1EB4166591F356 = {
+			isa = PBXGroup;
+			children = (
+				69AFC64D9D5B27531ED548B4,
+				A5803EC528636E9F709AC903,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		B6E09C95874670482DEA71ED = {
+			isa = PBXGroup;
+			children = (
+				ED1ED1DF6ECE5AE25D8696E7,
+				8C4BB59C35BC2B8B2D3369C2,
+				E47A61C586CF2137DA766FE4,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EABE2458C5EC8DF25030CDC2 = {
+			isa = PBXGroup;
+			children = (
+				545E990EA7B7115DF3C3E37A,
+				CBE7008D259018F4B07366C6,
+				A90C02CB20343D122D4A25B1,
+				637BF412B8AE55F7ACD7BB6E,
+				C239E9CB4AAC39C7EECAAD7B,
+				63606CCA3D6F093443915CD7,
+				B25686E811FD9AA111EBA2E3,
+				70B7B534DADD45BEF3AF441D,
+				097EF55B5C0981B63D69940E,
+				F27EFBFE988D49E4F56F5B22,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8F7FA3F2E055E0BD5F049A01 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE0DDA13E25841D59E48FF4F;
+			buildPhases = (
+				2878325FC5F93392541A61C5,
+				2882AFCC2ADFF4A44195740F,
+				D9726D546CEAB3DBAE2B5BA6,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Otoutsushi;
+			packageProductDependencies = (
+				67BF895CC246C42739BFCFC2,
+			);
+			productName = Otoutsushi;
+			productReference = B1F4B28D05F049577146EF27;
+			productType = "com.apple.product-type.application";
+		};
+		EBCD05E91F6286E111F3E4E9 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9D95465FFDC7756577D344A;
+			buildPhases = (
+				C29D45FB99A590A1FD77B530,
+				863D36AF83E41F790C5BFCC4,
+				A44FE9C3BA8081A111D52921,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5FBE26288EAA10FA010EECF8,
+			);
+			name = OtoutsushiUITests;
+			productName = OtoutsushiUITests;
+			productReference = FD6B1335E74A81655CC91D22;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					8F7FA3F2E055E0BD5F049A01 = { CreatedOnToolsVersion = 16.0; };
+					EBCD05E91F6286E111F3E4E9 = { CreatedOnToolsVersion = 16.0; TestTargetID = 8F7FA3F2E055E0BD5F049A01; };
+				};
+			};
+			buildConfigurationList = A1806D8FE767B99D399E13F3;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ja,
+				en,
+				Base,
+			);
+			mainGroup = 4EAE695AD1F489F78EA3E1C6;
+			packageReferences = (
+				A65FE13554DC5CEBF8AFB7C1,
+			);
+			productRefGroup = 2AC8BA37DAC32D5437812408;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8F7FA3F2E055E0BD5F049A01,
+				EBCD05E91F6286E111F3E4E9,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A44FE9C3BA8081A111D52921 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9726D546CEAB3DBAE2B5BA6 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				30D43E3A0E1970B430EBC7DE,
+				9B82F0DFDFECEA9AD63BF0D5,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2878325FC5F93392541A61C5 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1072EDE7992AB509480D78A1,
+				04633C9D2CC1D0E7DC2BDBF8,
+				920DD0A52A63F138BB6E84EF,
+				EC150656992D7F3563187E63,
+				F5BBFBF16E14CA9FCC1A7187,
+				730BEA7944D95AD8FBAB9D93,
+				B6DDDA96EA85206404C4480D,
+				C92FB9C9283A35A99890A491,
+				D2742AD00B9489334689D1AC,
+				B897AADCCBA544CC5C637284,
+				35A1CF30F0738B0CBB2524E2,
+				573BBC0E4870B0D57B308227,
+				70CE3F7489AF4A8A370C8A37,
+				49F135596ACB4D7084C0F26C,
+				B645988F8285DFC492A87669,
+				683DA88658C72F5C6E86EE20,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C29D45FB99A590A1FD77B530 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41D7F172833C3A0EA85367F9,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5FBE26288EAA10FA010EECF8 = {
+			isa = PBXTargetDependency;
+			target = 8F7FA3F2E055E0BD5F049A01;
+			targetProxy = 9984A2CB1AFC08FC6A4D657A;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		10EB344DE9DD4D49CFD6564F = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Otoutsushi/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.otoutsushi.studio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		451CD3DE91AA8C4123577316 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.otoutsushi.studio.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Otoutsushi;
+			};
+			name = Debug;
+		};
+		6AFE22E70BE079CBB63426F8 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8F3A0FC551070993828FED91 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Otoutsushi/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.otoutsushi.studio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D441163268D07FA327D87B8F = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.otoutsushi.studio.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Otoutsushi;
+			};
+			name = Release;
+		};
+		D48F58F8CA231B2301441318 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1806D8FE767B99D399E13F3 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D48F58F8CA231B2301441318,
+				6AFE22E70BE079CBB63426F8,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE0DDA13E25841D59E48FF4F = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F3A0FC551070993828FED91,
+				10EB344DE9DD4D49CFD6564F,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E9D95465FFDC7756577D344A = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				451CD3DE91AA8C4123577316,
+				D441163268D07FA327D87B8F,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A65FE13554DC5CEBF8AFB7C1 = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = OtoutsushiKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		67BF895CC246C42739BFCFC2 = {
+			isa = XCSwiftPackageProductDependency;
+			productName = OtoutsushiKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}

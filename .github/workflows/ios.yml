@@ -1,0 +1,82 @@
+name: iOS
+
+on:
+  pull_request:
+    paths: ["ios/**", ".github/workflows/ios.yml", "otoutsushi/model.py", "otoutsushi/storage.py", "otoutsushi/library.py", "otoutsushi/text.py", "tests/test_text_reference.py"]
+  push:
+    branches: [main]
+    paths: ["ios/**", ".github/workflows/ios.yml", "otoutsushi/model.py", "otoutsushi/storage.py", "otoutsushi/library.py", "otoutsushi/text.py", "tests/test_text_reference.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app:
+    name: Build and test the iOS app
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Toolchain
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_16*.app | sort -V | tail -1)"
+          xcodebuild -version
+          swift --version
+      - name: Shared core tests (OtoutsushiKit)
+        working-directory: ios/OtoutsushiKit
+        run: swift test
+      - name: The desktop reads the songs the phone writes
+        # The desktop's own model (pydantic) validates each folder, as it would open it.
+        run: |
+          python3 -m venv "$RUNNER_TEMP/check"
+          "$RUNNER_TEMP/check/bin/pip" install --quiet pydantic==2.12.5
+          (cd ios/OtoutsushiKit && OTOUTSUSHI_EXPORT_DIR="$RUNNER_TEMP/otoutsushi-export" swift test --filter DesktopCompatibilityExport)
+          "$RUNNER_TEMP/check/bin/python" ios/scripts/check_desktop_reads.py "$RUNNER_TEMP/otoutsushi-export"
+      - name: The Xcode project matches its generator
+        run: |
+          python3 ios/scripts/generate_xcodeproj.py
+          git diff --exit-code -- ios/Otoutsushi.xcodeproj
+      - name: Choose a simulator
+        run: |
+          id=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          devices = json.load(sys.stdin)["devices"]
+          runtimes = sorted((r for r in devices if "iOS" in r), key=lambda r: [int(x) for x in r.split("iOS-")[1].split("-")])
+          for runtime in reversed(runtimes):
+              for d in devices[runtime]:
+                  if d["name"].startswith("iPhone"):
+                      print(d["udid"]); sys.exit()
+          ')
+          echo "SIMULATOR=$id" >> "$GITHUB_ENV"
+          xcrun simctl list devices available | grep "$id"
+      - name: Debug build and UI tests
+        run: |
+          xcodebuild test \
+            -project ios/Otoutsushi.xcodeproj -scheme Otoutsushi \
+            -destination "id=$SIMULATOR" \
+            -resultBundlePath build/ios-tests.xcresult \
+            CODE_SIGNING_ALLOWED=NO > build-test.log 2>&1 || { grep -E "error:|failed|Test Case" build-test.log | tail -100; tail -60 build-test.log; exit 1; }
+          grep -E "warning:|Test Case|\*\* " build-test.log || true
+      - name: Release build for devices (unsigned)
+        run: |
+          xcodebuild build \
+            -project ios/Otoutsushi.xcodeproj -scheme Otoutsushi -configuration Release \
+            -destination "generic/platform=iOS" \
+            CODE_SIGNING_ALLOWED=NO > build-release.log 2>&1 || { grep -E "error:" build-release.log | tail -100; tail -60 build-release.log; exit 1; }
+          grep -E "warning:|\*\* " build-release.log || true
+      - name: Keep the logs and test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-build
+          path: |
+            build-*.log
+            build/ios-tests.xcresult
+          if-no-files-found: ignore

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "otoutsushi"
+version = "0.1.0"
+description = "Local transcription and practice studio for guitar, bass, drums and vocals"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "numpy==1.26.4", "scipy==1.14.1", "librosa==0.11.0",
+  "soundfile==0.13.1", "basic-pitch[onnx]==0.4.0",
+  "demucs==4.0.1", "torch==2.10.0", "torchaudio==2.10.0",
+  "mido==1.3.3", "pydantic==2.12.5", "openai-whisper==20250625",
+  "rotary-embedding-torch==0.9.1",
+  "piano-transcription-inference==0.0.5", "torchlibrosa==0.1.0", "matplotlib==3.9.2",
+  "setuptools<81",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.3", "ruff==0.15.10", "pyinstaller>=6.0,<7", "mir_eval==0.8.2"]
+
+[tool.setuptools.packages.find]
+include = ["otoutsushi*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+# Third-party code kept as published, so it can be compared with its source.
+extend-exclude = ["otoutsushi/vendor"]
+
+[tool.ruff.lint]
+# Commands take argument lists: no shell expansion of paths or user input.
+extend-select = ["S602", "S604", "S605"]

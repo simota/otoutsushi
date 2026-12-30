@@ -1,0 +1,11 @@
+{
+  "bundle": {
+    "macOS": {
+      "signingIdentity": "-"
+    },
+    "resources": {
+      "../.runtime/worker/otoutsushi-worker/": "worker/",
+      "../.runtime/models/": "models/"
+    }
+  }
+}
