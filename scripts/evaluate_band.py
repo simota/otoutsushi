@@ -1,6 +1,6 @@
 """Synthetic band mixtures with known bass, guitar and vocal parts, scored per instrument.
 
-Real licensed bass/band annotations are not available (docs/evaluation-data.md at commit 1a119fa). These
+Real licensed bass/band annotations are not available. These
 fixtures isolate failure modes that matter for bass: a weak fundamental against strong
 upper harmonics, kick-drum energy in the same band, low guitar notes and octave jumps.
 They are development fixtures, not evidence of general accuracy on real recordings.

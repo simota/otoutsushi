@@ -1,5 +1,4 @@
-// Checks the song screen's toolbar and side panel across window widths (docs/handoff.md at commit 1a119fa,
-// 2026-12-05): the toolbar must not overflow, and after choosing a note far down the
+// Checks the song screen's toolbar and side panel across window widths: the toolbar must not overflow, and after choosing a note far down the
 // note list, the selection editor's heading must still be in the window.
 //
 //   .venv/bin/python scripts/sqi/fixture.py .      # the demo song

@@ -422,9 +422,8 @@ test("playback stays smooth while parts are muted, soloed and switched", async (
   );
   console.log(`PERF ${label}\n${JSON.stringify(report, null, 1)}`);
 
-  // Guards against regressing to the state before playback was reworked (recorded in
-  // docs/validation.md at commit 1a119fa): whole-app re-rendering every frame, a locked UI, silence
-  // while the mix changes, and restarts on unrelated changes.
+  // Guards against whole-app re-rendering every frame, a locked UI, silence while the
+  // mix changes, and restarts on unrelated changes.
   const at = (name: string) => report[name] as ReturnType<typeof analyze>;
   expect(at("steady").scriptMsPerSec).toBeLessThan(250);
   expect(at("steady").longTasks).toBeLessThanOrEqual(2);

@@ -1,7 +1,7 @@
 """Higher-quality separation with BS-RoFormer SW, used instead of htdemucs_6s once downloaded.
 
 On GuitarSet guitars over known bass and drums it left a sixth of htdemucs_6s's guitar
-error and a fifth of its bass error (docs/accuracy-evaluation.md at commit 1a119fa), at about six times the
+error and a fifth of its bass error, at about six times the
 CPU time. Apple's GPU was no faster, so it runs on the CPU like the rest of the worker.
 
 The weight's license, author and training data could not be confirmed; it is downloaded

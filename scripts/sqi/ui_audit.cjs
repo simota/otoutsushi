@@ -1,4 +1,4 @@
-// The UI audit behind docs/quality-sqi.md at commit 1a119fa: the same screens, viewports, data and checks
+// The UI audit: the same screens, viewports, data and checks
 // before and after a change. Not part of the test suite; axe-core is not a dependency.
 //
 //   .venv/bin/python scripts/sqi/fixture.py .      # the demo song, in .runtime/projects

@@ -1,4 +1,4 @@
-"""Counts behind the design rows (DQI) of docs/quality-sqi-2.md at commit 1a119fa.
+"""Counts that describe how the UI code is structured.
 
 usage: python scripts/sqi/design_metrics.py [repo]
 

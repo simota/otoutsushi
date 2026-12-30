@@ -1,4 +1,4 @@
-"""Repository rules that used to live only in prose (ios/README.md, docs/ios, handoff).
+"""Repository rules for the iOS app and the desktop bundle.
 
 Each test fails on a violation. An exception must be listed here with its reason.
 """

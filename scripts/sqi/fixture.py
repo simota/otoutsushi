@@ -1,4 +1,4 @@
-"""Writes the fixed demo song of the UI audit (docs/quality-sqi.md at commit 1a119fa).
+"""Writes the fixed demo song of the UI audit.
 
 usage: .venv/bin/python scripts/sqi/fixture.py <repo>   -> <repo>/.runtime/projects/sqi-demo
 """

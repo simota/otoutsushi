@@ -17,7 +17,7 @@ METRICS = RULES + CHANGES + ORACLE
 BOOTSTRAP_SEED = 0
 BOOTSTRAP_RESAMPLES = 10000
 CONFIDENCE = 0.95
-# The rule of docs/validation.md at commit 1a119fa: no metric's mean may drop by more than MEAN_DROP and no
+# The rule for adopting a change: no metric's mean may drop by more than MEAN_DROP and no
 # recording by more than RECORDING_DROP. Metrics are stored to four decimals; differences
 # are rounded so that a drop of exactly a limit does not exceed it.
 MEAN_DROP = 0.005

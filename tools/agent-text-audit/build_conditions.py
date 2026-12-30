@@ -12,7 +12,7 @@ outside the allowed text paths.
 import hashlib, io, json, re, shutil, subprocess, sys, tarfile
 from pathlib import Path
 
-PERMALINK = "https://github.com/simota/otoutsushi/blob/1a119fa5f8f643abbd1a87c665d5b39ae1384dca/"
+PERMALINK = "https://github.com/simota/audio2tab/blob/1a119fa5f8f643abbd1a87c665d5b39ae1384dca/"
 TEXT = re.compile(r"^(docs/.*|README\.md|ios/README\.md|AGENTS\.md)$")
 
 

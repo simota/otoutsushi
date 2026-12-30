@@ -1,4 +1,4 @@
-"""Counts behind the design-system rows of docs/quality-sqi.md at commit 1a119fa.
+"""Counts that describe how consistently the styles use the design tokens.
 
 usage: python scripts/sqi/style_metrics.py [repo]
 

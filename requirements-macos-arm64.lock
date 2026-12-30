@@ -1,5 +1,4 @@
 # Pinned for Python 3.11 on macOS arm64; resolved with a macOS 14 target.
-# macOS runtime validation of the Torch 2.10.0 / pytest 9.0.3 update is pending.
 Jinja2==3.1.6
 MarkupSafe==3.0.3
 PyYAML==6.0.3

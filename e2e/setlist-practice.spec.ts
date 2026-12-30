@@ -4,8 +4,7 @@ import { cpSync, existsSync, mkdtempSync } from "node:fs";
 import path from "node:path";
 import { confirmWith, showPlaylist } from "./nav";
 
-// Acceptance tests for docs/specs/setlist-practice.md at commit 1a119fa; TC numbers follow
-// docs/specs/setlist-practice.acceptance.md at commit 1a119fa.
+// Acceptance tests for practising with a setlist; TC numbers identify the cases.
 
 let folder: string;
 const roots: string[] = [];

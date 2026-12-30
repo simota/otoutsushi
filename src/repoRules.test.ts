@@ -1,5 +1,4 @@
-// Repository rules that used to live only in prose (docs/handoff.md, docs/navigation.md,
-// README). Each test fails on a violation; an exception has to be listed here with its
+// Repository rules. Each test fails on a violation; an exception has to be listed here with its
 // reason, so a new one is a reviewed change rather than an oversight.
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";

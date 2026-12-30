@@ -1,4 +1,4 @@
-// The playback bar across window widths (docs/quality-sqi-2.md at commit 1a119fa): for each width, how far
+// The playback bar across window widths: for each width, how far
 // its rightmost element reaches past the window ("over", px; negative is inside) and
 // which of its texts break onto a second line. The audit (ui_audit.cjs) sees only two
 // widths; the bar's breakpoints sit between them. Run with the dev server and the demo
