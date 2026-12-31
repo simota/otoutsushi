@@ -41,6 +41,7 @@ export class Jobs {
   private listeners = new Set<() => void>();
   private current = "";
   private stops = false;
+  private analysisStops = false;
 
   /** `stop` tells the worker to stop the job with that id (bridge.cancel). */
   constructor(
@@ -66,6 +67,9 @@ export class Jobs {
   }
   get analysis() {
     return this.state.analysis;
+  }
+  get analysisStopped() {
+    return this.analysisStops;
   }
   /** Whether `root` is being analysed in the background. */
   analysing(root: string) {
@@ -121,6 +125,7 @@ export class Jobs {
   ): Promise<T | typeof REFUSED> {
     if (this.state.analysis) return REFUSED;
     const task = { root, title, id: this.newId() };
+    this.analysisStops = false;
     this.set({ analysis: task });
     try {
       return await job(task);
@@ -132,7 +137,9 @@ export class Jobs {
   /** 解析を中止. */
   stopAnalysis() {
     const task = this.state.analysis;
-    if (task) void this.stopJob(task.id);
+    if (!task) return;
+    this.analysisStops = true;
+    void this.stopJob(task.id);
   }
 
   private set(change: Partial<JobState>) {

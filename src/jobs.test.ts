@@ -132,6 +132,18 @@ describe("background analysis", () => {
     );
   });
 
+  it("reports the analysis as stopped until the next one starts", async () => {
+    const { jobs } = setup();
+    await jobs.analyse("/a", "a", async () => {
+      expect(jobs.analysisStopped).toBe(false);
+      jobs.stopAnalysis();
+    });
+    expect(jobs.analysisStopped).toBe(true);
+    await jobs.analyse("/a", "a", async () => {
+      expect(jobs.analysisStopped).toBe(false);
+    });
+  });
+
   it("stops the analysis under its task's id", async () => {
     const { jobs, stopped } = setup();
     const analysis = pending();

@@ -336,6 +336,9 @@ interface Recovery {
 const VIEWS = ["player", "score", "chords"] as const;
 type View = (typeof VIEWS)[number];
 
+const AUTOMATIC_STOPPED =
+  "自動の採譜を中止しました。設定を選んで「採譜する」を押してください";
+
 export function App() {
   const [data, setData] = useState<Result | null>(null);
   // The library, or the open song; without a song only the library can show.
@@ -1577,14 +1580,18 @@ export function App() {
     // settings; they stay available for a second pass.
     if (!models.separation) return false;
     if (background) {
-      void backgroundAnalysis(result, {
-        mode: "auto",
-        instrument: "auto",
-        start_sec: 0,
-        end_sec: result.project.duration_sec,
-        onset_threshold: threshold,
-        rhythm: "auto",
-      });
+      void backgroundAnalysis(
+        result,
+        {
+          mode: "auto",
+          instrument: "auto",
+          start_sec: 0,
+          end_sec: result.project.duration_sec,
+          onset_threshold: threshold,
+          rhythm: "auto",
+        },
+        true,
+      );
       return false;
     }
     try {
@@ -1604,9 +1611,7 @@ export function App() {
       return true;
     } catch (e) {
       if (!jobs.stopped) throw e;
-      setNotice(
-        "自動の採譜を中止しました。設定を選んで「採譜する」を押してください",
-      );
+      setNotice(AUTOMATIC_STOPPED);
       // A batch sees jobs.stopped and does not go on to the next file.
       return false;
     }
@@ -1876,6 +1881,7 @@ export function App() {
   async function backgroundAnalysis(
     song: Result,
     options: Record<string, unknown>,
+    automatic = false,
   ) {
     const title = song.project.title;
     await jobs
@@ -1898,7 +1904,10 @@ export function App() {
         setNotice("採譜しました。原音を聴きながら要確認の音を修正してください");
         void loadLibrary();
       })
-      .catch((e) => setError(`「${title}」: ${messageOf(e)}`));
+      .catch((e) => {
+        if (automatic && jobs.analysisStopped) setNotice(AUTOMATIC_STOPPED);
+        else setError(`「${title}」: ${messageOf(e)}`);
+      });
   }
   async function splitVocals() {
     if (!data) return;
