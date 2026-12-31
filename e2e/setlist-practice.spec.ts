@@ -915,6 +915,23 @@ test("sets the setlist's type as large as fits one A4 page", async ({
     await page.emulateMedia({ media: "screen" });
     return { size, pages: pdf.match(/\/Type\s*\/Page\b/g)?.length };
   };
+  await page.route("**/api/rpc", async (route) => {
+    const { request } = route.request().postDataJSON();
+    if (request.command !== "library" || !request.roots)
+      return route.continue();
+    const songs = request.roots.map((root: string) => ({
+      root,
+      title: null,
+      duration_sec: null,
+      instruments: [],
+      modified: null,
+      status: "ok",
+    }));
+    await route.fulfill({
+      contentType: "application/x-ndjson",
+      body: JSON.stringify({ event: "result", data: { songs } }) + "\n",
+    });
+  });
   await page.goto("/");
   // A short set prints at the largest size, its rows spread down the page.
   expect(await pages(5, "曲")).toEqual({ size: 96, pages: 1 });

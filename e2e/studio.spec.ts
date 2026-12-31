@@ -233,7 +233,7 @@ async function importWithoutAutoTranscription(page: Page) {
   await modelsKnown(page);
   await importAudio(page);
   await expect(page.locator(".audio-panel")).toBeVisible();
-  await page.getByRole("button", { name: "中止", exact: true }).click();
+  await page.getByRole("button", { name: "解析を中止", exact: true }).click();
   release();
   await expect(
     page.getByRole("heading", { name: "採譜の準備ができました" }),
@@ -816,6 +816,7 @@ save(root,p,p.revision)
   await reviewOnly.uncheck();
   await expect(rows).toHaveCount(3);
   await page.getByRole("button", { name: "保存", exact: true }).click();
+  await expect(page.getByRole("status")).toContainText("曲を保存しました");
   await expect(
     page.getByRole("button", { name: "保存", exact: true }),
   ).toBeDisabled();
@@ -924,6 +925,7 @@ save(root,p,p.revision)
   await expect(rows).toHaveCount(0);
   await expect(page.locator(".score-caption")).toContainText("要確認 0 音");
   await page.getByRole("button", { name: "保存", exact: true }).click();
+  await expect(page.getByRole("status")).toContainText("曲を保存しました");
   await expect(
     page.getByRole("button", { name: "保存", exact: true }),
   ).toBeDisabled();
@@ -936,9 +938,12 @@ save(root,p,p.revision)
   await rows.filter({ hasText: "E2" }).click();
   await page.getByRole("button", { name: "音符を削除", exact: true }).click();
   await expect(rows).toHaveCount(1);
+  await page.getByRole("button", { name: "保存", exact: true }).click();
+  await expect(page.getByRole("status")).toContainText("曲を保存しました");
   await page.getByRole("button", { name: "元に戻す", exact: true }).click();
   await expect(rows).toHaveCount(2);
   await page.getByRole("button", { name: "保存", exact: true }).click();
+  await expect(page.getByRole("status")).toContainText("曲を保存しました");
   await expect(
     page.getByRole("button", { name: "保存", exact: true }),
   ).toBeDisabled();
@@ -2046,9 +2051,9 @@ test("prints both parts with unresolved notes and cancels without replacing the 
     .getByRole("button", { name: "指定範囲を再解析", exact: true })
     .click();
   await expect(
-    page.getByRole("button", { name: "中止", exact: true }),
+    page.getByRole("button", { name: "解析を中止", exact: true }),
   ).toBeVisible();
-  await page.getByRole("button", { name: "中止", exact: true }).click();
+  await page.getByRole("button", { name: "解析を中止", exact: true }).click();
   await expect(page.getByRole("alert")).toContainText("中止");
   expect(readFileSync(path.join(notationRoot, "project.json"), "utf8")).toEqual(
     before,
@@ -2287,7 +2292,9 @@ test("imports audio, runs real inference, edits and reopens a saved score", asyn
   ).toHaveCount(0);
   await page.getByRole("button", { name: "元に戻す", exact: true }).click();
   await expect(page.locator(".note-list tbody tr").first()).toContainText("F2");
-  await page.getByRole("button", { name: "保存", exact: true }).click();
+  await expect(
+    page.getByRole("button", { name: "保存", exact: true }),
+  ).toBeDisabled();
   await page.getByRole("button", { name: "原音", exact: true }).click();
   await page
     .getByRole("combobox", { name: "ループ範囲" })
