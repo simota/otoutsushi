@@ -18,3 +18,4 @@ ios/OtoutsushiKit/.build/
 ios/OtoutsushiKit/.swiftpm/
 ios/**/xcuserdata/
 ios/DerivedData/
+.verify/

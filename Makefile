@@ -1,11 +1,7 @@
 .PHONY: check models bundle app
 
 check:
-	.venv/bin/ruff check otoutsushi scripts tests
-	.venv/bin/python -m pytest -q
-	npm test
-	npm run build
-	cargo test --manifest-path src-tauri/Cargo.toml
+	./scripts/verify.sh --full
 
 models:
 	.venv/bin/python -c 'from pathlib import Path; from otoutsushi.engine import setup_models; setup_models(Path(".runtime/models"), lambda *args: print(*args))'

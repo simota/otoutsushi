@@ -2,10 +2,10 @@ name: iOS
 
 on:
   pull_request:
-    paths: ["ios/**", ".github/workflows/ios.yml", "otoutsushi/model.py", "otoutsushi/storage.py", "otoutsushi/library.py", "otoutsushi/text.py", "tests/test_text_reference.py"]
+    paths: ["ios/**", ".github/workflows/ios.yml", "scripts/verify.sh", "otoutsushi/model.py", "otoutsushi/storage.py", "otoutsushi/library.py", "otoutsushi/text.py", "tests/test_text_reference.py"]
   push:
     branches: [main]
-    paths: ["ios/**", ".github/workflows/ios.yml", "otoutsushi/model.py", "otoutsushi/storage.py", "otoutsushi/library.py", "otoutsushi/text.py", "tests/test_text_reference.py"]
+    paths: ["ios/**", ".github/workflows/ios.yml", "scripts/verify.sh", "otoutsushi/model.py", "otoutsushi/storage.py", "otoutsushi/library.py", "otoutsushi/text.py", "tests/test_text_reference.py"]
   workflow_dispatch:
 
 permissions:
@@ -29,20 +29,11 @@ jobs:
           sudo xcode-select -s "$(ls -d /Applications/Xcode_16*.app | sort -V | tail -1)"
           xcodebuild -version
           swift --version
-      - name: Shared core tests (OtoutsushiKit)
-        working-directory: ios/OtoutsushiKit
-        run: swift test
-      - name: The desktop reads the songs the phone writes
-        # The desktop's own model (pydantic) validates each folder, as it would open it.
+      - name: Shared core, desktop compatibility and the generated Xcode project
         run: |
-          python3 -m venv "$RUNNER_TEMP/check"
-          "$RUNNER_TEMP/check/bin/pip" install --quiet pydantic==2.12.5
-          (cd ios/OtoutsushiKit && OTOUTSUSHI_EXPORT_DIR="$RUNNER_TEMP/otoutsushi-export" swift test --filter DesktopCompatibilityExport)
-          "$RUNNER_TEMP/check/bin/python" ios/scripts/check_desktop_reads.py "$RUNNER_TEMP/otoutsushi-export"
-      - name: The Xcode project matches its generator
-        run: |
-          python3 ios/scripts/generate_xcodeproj.py
-          git diff --exit-code -- ios/Otoutsushi.xcodeproj
+          python3 -m venv .venv
+          .venv/bin/pip install --quiet pydantic==2.12.5
+          ./scripts/verify.sh --full ios
       - name: Choose a simulator
         run: |
           id=$(xcrun simctl list devices available -j | python3 -c '
@@ -76,7 +67,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ios-build
+          include-hidden-files: true
           path: |
+            .verify/logs/
             build-*.log
             build/ios-tests.xcresult
           if-no-files-found: ignore

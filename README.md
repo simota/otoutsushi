@@ -167,10 +167,9 @@ npm run desktop  # Tauriの開発版
 ### 検証
 
 ```sh
-make check
 make models
 npx playwright install chromium
-npm run test:e2e
+make check
 ```
 
 E2Eは既知の音高を持つ音声を生成し、実モデルによる採譜、音符修正、保存・再読込、MusicXML、PDF、再生の操作を行います。保存失敗・通信遅延・端末内ストレージの障害を扱う回帰テストでは、該当する応答や障害を再現します。GitHub Actionsには、Python・フロント・E2E、macOSのネイティブテスト、iOSのビルドとUIテストを設定しています。

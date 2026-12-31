@@ -1,0 +1,27 @@
+*                                       @simota
+
+/otoutsushi/model.py                    @simota
+/otoutsushi/storage.py                  @simota
+/otoutsushi/weights.py                  @simota
+/otoutsushi/vendor/                     @simota
+/src-tauri/capabilities/                @simota
+/src-tauri/tauri.conf.json              @simota
+/src-tauri/tauri.bundle.conf.json       @simota
+
+/package.json                           @simota
+/package-lock.json                      @simota
+/pyproject.toml                         @simota
+/requirements-macos-arm64.lock          @simota
+/src-tauri/Cargo.toml                   @simota
+/src-tauri/Cargo.lock                   @simota
+/ios/OtoutsushiKit/Package.swift        @simota
+
+/AGENTS.md                              @simota
+/CLAUDE.md                              @simota
+/REVIEW.md                              @simota
+/Makefile                               @simota
+/scripts/verify.sh                      @simota
+/tests/test_architecture.py             @simota
+/tests/test_repo_rules.py               @simota
+/src/repoRules.test.ts                  @simota
+/.github/                               @simota
